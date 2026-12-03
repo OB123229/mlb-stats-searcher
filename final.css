@@ -1,0 +1,102 @@
+header {
+    display: flex;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    background: white;
+    padding: 10px;
+    width: 100%;
+    background-color:rgb(37, 37, 88) ;
+    outline: 2px solid black;
+    max-width: 1695px;
+
+}
+header span {
+    font-size: 20px;
+    font-weight: bold;
+    text-align: left;
+    font-family: monospace;
+    color: white;
+}
+header nav {
+    display: flex;
+    justify-content: center;
+    flex: 1;
+    gap: 20px;
+    font-family: monospace;
+    color: white;
+}
+a {
+    text-decoration: none;
+    color: white;
+    font-family: monospace;
+    padding-right: 50px;
+}
+body{
+    background-color: grey;
+}
+.h-title{
+    font-family: monospace;
+    font-weight: bold;
+    color: white;
+}
+p{
+    font-family: monospace;
+    font-weight: bold;
+}
+h2{
+    font-family: monospace;
+    font-weight: bold;
+}
+input{
+    font-family: monospace;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 5px;
+    border: 2px solid #555;
+    background-color: #f4f4f4;
+    transition: 0.2s ease;
+}
+.checkboxes {
+    display: grid;
+    grid-template-columns: repeat(8, minmax(150px, 1fr)); 
+    grid-auto-rows: 50px; 
+    max-width: 1300x; 
+    margin-bottom: 20px;
+    background-color: rgba(255, 0, 0, 0.641);
+    padding-top: 25px;
+    accent-color: rgb(37, 37, 88); 
+    outline: 2px solid black;
+    margin-top:20px;
+    
+  }
+#statResults {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    font-family: monospace;
+
+  }
+
+button {
+    background-color: rgb(37, 37, 88);
+    color: #f4f4f4;
+    padding: 10px 20px;
+    border: 2px solid #555;
+    border-radius: 4px;
+    font-family: monospace;
+    transition: 0.2s ease;
+  }
+  label{
+    font-family: monospace;
+    font-weight : bold;
+  }
+ #results {
+    padding-top: 10px;
+    font-family: monospace;
+    font-weight: bold;
+    
+  }
+ul{
+    margin-top:-10px;
+}

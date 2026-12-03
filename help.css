@@ -1,0 +1,46 @@
+header {
+    display: flex;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    background: white;
+    padding: 10px;
+    width: 100%;
+    background-color:rgb(37, 37, 88) ;
+    outline: 2px solid black;
+
+}
+header span {
+    font-size: 20px;
+    font-weight: bold;
+    text-align: left;
+    font-family: monospace;
+    color: white;
+}
+header nav {
+    display: flex;
+    justify-content: center;
+    flex: 1;
+    gap: 20px;
+    font-family: monospace;
+    color: white;
+}
+a {
+    text-decoration: none;
+    color: white;
+    font-family: monospace;
+    padding-right: 50px;
+}
+body{
+    background-color: grey;
+    font-family: monospace;
+}
+ul li{
+    margin-bottom: 20px;
+}
+strong{
+    text-decoration-line: underline;
+}
+section{
+    font-size: 20px;
+}

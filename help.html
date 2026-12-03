@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MLB Player Stats Help</title>
+  <link rel="stylesheet" href="help.css">
+  <script src="finalfront.js"></script>
+</head>
+<body>
+  <header> 
+    <span> MLB Player Stats Search </span>
+    <nav>
+      <a href="/">Hitting Search</a>
+      <a href="/pitching">Pitching Search</a>
+      <a href="/help">Help</a>
+    </nav>
+  </header>
+
+  <h2>Stat Definitions</h2>
+  
+  <section class = "t">
+    <h3>Hitting Stats</h3>
+    <ul>
+      <li><strong>Home Runs:</strong> Number of home runs hit. Shown as a total count across the season.</li>
+      <li><strong>Batting Average (AVG):</strong> Hits divided by at-bats. Displayed as a decimal (e.g., .275).</li>
+      <li><strong>Runs:</strong> Total times the player crossed home plate. Cumulative for the season.</li>
+      <li><strong>Hits:</strong> Total hits (singles, doubles, triples, home runs). Shown as a season total.</li>
+      <li><strong>Doubles / Triples:</strong> Extra-base hits. Counted separately and accumulated through the season.</li>
+      <li><strong>Runs Batted In (RBI):</strong> Runs scored from a player's hit or sacrifice. Cumulative total.</li>
+      <li><strong>Walks (BB):</strong> Times the batter was walked. Totalled for the season.</li>
+      <li><strong>Strikeouts:</strong> Times the batter struck out. Tracked per at-bat, summed for season.</li>
+      <li><strong>Stolen Bases:</strong> Bases stolen without a hit. Season total shown.</li>
+      <li><strong>On-Base Percentage (OBP):</strong> (Hits + Walks + HBP) / (At Bats + Walks + HBP + Sac Flies). Displayed as a decimal.</li>
+      <li><strong>Slugging Percentage (SLG):</strong> Total bases / at-bats. Reflects power, shown as a decimal.</li>
+      <li><strong>OPS:</strong> OBP + SLG. Combined effectiveness stat, shown as decimal.</li>
+      <li><strong>Games Played:</strong> Number of games the player appeared in. Total per season.</li>
+      <li><strong>At Bats:</strong> Plate appearances excluding walks and sacrifices. Season total.</li>
+      <li><strong>Total Bases:</strong> 1 for single, 2 for double, etc. Accumulated for season.</li>
+      <li><strong>Plate Appearances:</strong> All batting appearances. Season total.</li>
+      <li><strong>Caught Stealing:</strong> Times thrown out attempting to steal. Counted across season.</li>
+      <li><strong>Hit By Pitch:</strong> Times batter was hit. Tracked as season total.</li>
+      <li><strong>Sacrifice Bunts / Flies:</strong> Outs made while advancing runners. Counted per type, season total.</li>
+      <li><strong>Ground Into Double Play (GIDP):</strong> Times causing double play. Counted cumulatively.</li>
+      <li><strong>Intentional Walks:</strong> Walks given on purpose. Tracked throughout season.</li>
+      <li><strong>Left On Base:</strong> Number of runners stranded. Shown as a cumulative stat.</li>
+    </ul>
+  </section>
+  
+  <section class = "b">
+    <h3>Pitching Stats</h3>
+    <ul>
+      <li><strong>Wins / Losses:</strong> Result credited to pitcher based on game outcome. Totaled over season.</li>
+      <li><strong>ERA (Earned Run Average):</strong> (Earned runs × 9) / innings pitched. Rounded to two decimals.</li>
+      <li><strong>Games Played / Started:</strong> Appearances in relief or as a starter. Separate season totals.</li>
+      <li><strong>Complete Games / Shutouts:</strong> Full games pitched; shutouts = 0 runs allowed. Season total.</li>
+      <li><strong>Saves:</strong> Credit for maintaining a close win. Total saves recorded.</li>
+      <li><strong>Innings Pitched:</strong> Number of innings pitched. Includes partial innings as .1 or .2.</li>
+      <li><strong>Hits / Runs / Earned Runs:</strong> Totals allowed. Season cumulative.</li>
+      <li><strong>Home Runs:</strong> Home runs allowed. Accumulated per outing.</li>
+      <li><strong>Walks (BB):</strong> Free passes issued. Counted for entire season.</li>
+      <li><strong>Strikeouts:</strong> Batters struck out. Tracked game by game.</li>
+      <li><strong>WHIP:</strong> (Walks + Hits) / Innings pitched. Lower WHIP is better, shown as decimal.</li>
+      <li><strong>Opponent Batting Average:</strong> Hits allowed / at-bats faced. Indicates pitcher control.</li>
+      <li><strong>Pitches Thrown / Strikes:</strong> Total and strikes recorded. Used for pitch efficiency.</li>
+      <li><strong>Hit Batsmen:</strong> Batters hit. Tracked throughout the season.</li>
+      <li><strong>Balks:</strong> Rule violations. Counted per infraction.</li>
+      <li><strong>Wild Pitches:</strong> Pitches too far to be caught. Season total.</li>
+      <li><strong>Intentional Walks:</strong> Strategic walks. Logged over time.</li>
+      <li><strong>Pickoffs:</strong> Runner caught off base. Counted for pitcher effectiveness.</li>
+    </ul>
+  </section>
+
+</body>
+</html>

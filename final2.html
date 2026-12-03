@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MLB Player Stats</title>
+  <link rel="stylesheet" href="final.css">
+  <script src="finalfront.js"></script>
+</head>
+<body>
+<header> 
+    <span> MLB Player Stats Search </span>
+    <nav>
+        <a href="/">Hitting Search </a>
+        <a href="/pitching">Pitching Search</a>
+        <a href="/help">Help</a>
+    </nav>
+</header>
+
+<h2>Pitching Related Stats</h2>
+
+<label for="playerName">Search Player:</label>
+<input type="text" id="playerName" placeholder="Michael King">
+<button onclick="searchPlayer()">Search</button>
+<div id="results"></div>
+
+<br><br>
+
+<label for="season">Season Year:</label>
+<input type="number" id="season" placeholder="2024" value="2024" min="2000" max="2025">
+<br><br>
+
+<p>Select Stats:</p>
+<button id="toggleAllBtn" onclick="toggle_all()">Select All</button>
+<div class="checkboxes">
+  <label><input type="checkbox" name="stat" value="wins"> Wins</label>
+  <label><input type="checkbox" name="stat" value="losses"> Losses</label>
+  <label><input type="checkbox" name="stat" value="era"> ERA</label>
+  <label><input type="checkbox" name="stat" value="gamesPlayed"> Games Played</label>
+  <label><input type="checkbox" name="stat" value="gamesStarted"> Games Started</label>
+  <label><input type="checkbox" name="stat" value="completeGames"> Complete Games</label>
+  <label><input type="checkbox" name="stat" value="shutouts"> Shutouts</label>
+  <label><input type="checkbox" name="stat" value="saves"> Saves</label>
+  <label><input type="checkbox" name="stat" value="inningsPitched"> Innings Pitched</label>
+  <label><input type="checkbox" name="stat" value="hits"> Hits Allowed</label>
+  <label><input type="checkbox" name="stat" value="runs"> Runs Allowed</label>
+  <label><input type="checkbox" name="stat" value="earnedRuns"> Earned Runs</label>
+  <label><input type="checkbox" name="stat" value="homeRuns"> Home Runs Allowed</label>
+  <label><input type="checkbox" name="stat" value="baseOnBalls"> Walks (BB)</label>
+  <label><input type="checkbox" name="stat" value="strikeOuts"> Strikeouts</label>
+  <label><input type="checkbox" name="stat" value="whip"> WHIP</label>
+  <label><input type="checkbox" name="stat" value="battingAverage"> Opp. Batting Avg</label>
+  <label><input type="checkbox" name="stat" value="pitchesThrown"> Pitches Thrown</label>
+  <label><input type="checkbox" name="stat" value="strikes"> Strikes</label>
+  <label><input type="checkbox" name="stat" value="hitBatsmen"> Hit Batsmen</label>
+  <label><input type="checkbox" name="stat" value="balks"> Balks</label>
+  <label><input type="checkbox" name="stat" value="wildPitches"> Wild Pitches</label>
+  <label><input type="checkbox" name="stat" value="intentionalWalks"> Intentional Walks</label>
+  <label><input type="checkbox" name="stat" value="pickoffs"> Pickoffs</label>
+</div>
+
+<br>
+<button onclick="fetchStats()">Get Selected Stats</button>
+<div id="statResults"></div>
+
+<br>
+</body>
+</html>

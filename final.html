@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MLB Player Stats</title>
+<link rel="stylesheet" href="final.css">
+<script src="finalfront.js"></script>
+</head>
+<body>
+<header> 
+    <span class="h-title"> MLB Player Stats Search </span>
+    <nav>
+        <a href="/">Hitting Search </a>
+        <a href="/pitching">Pitching Search</a>
+        <a href="/help">Help</a>
+    </nav>
+</header>
+  <h2>Hitting Related Stats</h2>
+
+  
+  <label for="playerName">Search Player:</label>
+  <input type="text" id="playerName" placeholder="Fernando Tatis Jr.">
+  <button onclick="searchPlayer()">Search</button>
+  <div id="results"></div>
+
+  <br><br>
+  <br><br>
+  <label for="season">Season Year:</label>
+  <input type="number" id="season" placeholder="2024" value="2024" min="2000" max="2025">
+  <br><br>
+  
+
+
+
+    <p>Select Stats:</p>
+    <button id="toggleAllBtn" onclick="toggle_all()">Select All</button>
+    <div class="checkboxes">
+        <label><input type="checkbox" name="stat" value="homeRuns"> Home Runs</label>
+        <label><input type="checkbox" name="stat" value="avg"> Batting Average</label>
+        <label><input type="checkbox" name="stat" value="runs"> Runs</label>
+        <label><input type="checkbox" name="stat" value="hits"> Hits</label>
+        <label><input type="checkbox" name="stat" value="doubles"> Doubles</label>
+        <label><input type="checkbox" name="stat" value="triples"> Triples</label>
+        <label><input type="checkbox" name="stat" value="rbi"> Runs Batted In</label>
+        <label><input type="checkbox" name="stat" value="baseOnBalls"> Walks (BB)</label>
+        <label><input type="checkbox" name="stat" value="strikeOuts"> Strikeouts</label>
+        <label><input type="checkbox" name="stat" value="stolenBases"> Stolen Bases</label>
+        <label><input type="checkbox" name="stat" value="obp"> On-Base % (OBP)</label>
+        <label><input type="checkbox" name="stat" value="slg"> Slugging % (SLG)</label>
+        <label><input type="checkbox" name="stat" value="ops"> OPS</label>
+        <label><input type="checkbox" name="stat" value="gamesPlayed"> Games Played</label>
+        <label><input type="checkbox" name="stat" value="atBats"> At Bats</label>
+        <label><input type="checkbox" name="stat" value="totalBases"> Total Bases</label>
+        <label><input type="checkbox" name="stat" value="plateAppearances"> Plate Appearances</label>
+        <label><input type="checkbox" name="stat" value="caughtStealing"> Caught Stealing</label>
+        <label><input type="checkbox" name="stat" value="hitByPitch"> Hit By Pitch</label>
+        <label><input type="checkbox" name="stat" value="sacBunts"> Sac Bunts</label>
+        <label><input type="checkbox" name="stat" value="sacFlies"> Sac Flies</label>
+        <label><input type="checkbox" name="stat" value="groundIntoDoublePlay"> Ground Into DP</label>
+        <label><input type="checkbox" name="stat" value="intentionalWalks"> Intentional Walks</label>
+        <label><input type="checkbox" name="stat" value="leftOnBase"> Left On Base</label>
+      </div>
+    <br>
+    <button onclick="fetchStats()">Get Selected Stats</button>
+    <div id="statResults"></div>
+
+  <br>
+
